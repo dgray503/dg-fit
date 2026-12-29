@@ -1,4 +1,4 @@
-# DG Fit Family (version 1.3)
+# DG Fit Family (version 1.4)
 
 A responsive, installable, offline-capable progressive web app. No build process or package installation required.
 
@@ -47,3 +47,10 @@ Meal nutrients are illustrative estimates for adult portions (kcal computed from
 - Saved meals mark the selected slot as eaten and update the daily planned and checked-as-eaten totals. Favorite meals remain available for reuse; one-off logs do not become future recommendations.
 - MyFitnessPal: iPhone/iPad users can attempt a native app launch using the documented MFP URL scheme; an explicit website fallback stays available. This needs confirmation on a real iPhone and may vary by app/iOS version. No paid subscription or API integration.
 - Parent-only optional historical nutrition records: an adult profile can enable a local PIN-protected caregiver view for youth. Youth-facing screens remain number-free and no child calorie targets, deficit, weight, or physique tracking are provided. Parent records are not included in exports or cloud backups; the local PIN is a convenience barrier, not real account isolation. Importing or clearing local storage can erase these records. Only use when helpful for care, not for restriction.
+
+### Version 1.4
+- Quick Log recognizes 42 common prepared dishes (including beef pho, ramen, burritos, tacos, pizza and restaurant-style meals), all 100 DG Fit recipe names, and individual foods and add-ons. The catalog is local and free, not an AI or live restaurant nutrition API.
+- Standard dish portions have visible reference descriptions. Small and large portions scale standard estimates by 2/3 and 4/3; select exact weight/cups where supported. Examples: `beef pho`, `large bowl of beef pho with extra steak`, `2 slices of pepperoni pizza`. Unknown dishes must be matched or entered manually; the app does not silently invent values.
+- Beef pho uses a 3-cup USDA survey estimate summarized at https://macroji.com/blog/pho-calories (566 kcal, 42.7 g protein, 41.2 g carbs, 24 g fat). Other prepared meals use illustrative recipe/portion estimates, not verified nutrition labels. Check labels and actual serving sizes, and use the linked free USDA FoodData Central search for unlisted items. Food allergy tags are not exhaustive; e.g., pho may contain fish sauce.
+- Recent Quick Log meals and favorites can be re-logged. Existing saved records and optional adult nutrition settings remain unchanged. Child-facing nutrition counts remain disabled.
+
