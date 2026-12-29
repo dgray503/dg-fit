@@ -1,4 +1,4 @@
-# DG Fit Family (version 1.2)
+# DG Fit Family (version 1.3)
 
 A responsive, installable, offline-capable progressive web app. No build process or package installation required.
 
@@ -41,3 +41,9 @@ Meal nutrients are illustrative estimates for adult portions (kcal computed from
 - 100 simple built-in recipes (25 breakfasts, 25 lunches, 30 dinners and 20 snacks), with ingredients, instructions, approximate adult nutrition, searchable browsing, and direct in-app recipe links. Recipes work offline.
 - Choose preferred and unavailable workout days in the questionnaire. Availability is respected for planned strength/cardio; the recommendation favors recovery and preferred days, reducing frequency if fewer days are available. Existing profiles can edit their questionnaire.
 - Copy ingredient names to a daily or weekly grocery list; selected meals populate lists automatically. Add any recipe's ingredients, check off purchases, or copy the list. Duplicate names are combined, not quantities.
+
+### Version 1.3
+- Adult Quick Log: enter everyday foods and portions in conversational text. A local catalog of common foods estimates energy and macros; review matches and edit amounts/units before saving. Unmatched foods require a selection or the existing manual custom-meal form. Estimates are generic and approximate, not a complete nutrient database.
+- Saved meals mark the selected slot as eaten and update the daily planned and checked-as-eaten totals. Favorite meals remain available for reuse; one-off logs do not become future recommendations.
+- MyFitnessPal: iPhone/iPad users can attempt a native app launch using the documented MFP URL scheme; an explicit website fallback stays available. This needs confirmation on a real iPhone and may vary by app/iOS version. No paid subscription or API integration.
+- Parent-only optional historical nutrition records: an adult profile can enable a local PIN-protected caregiver view for youth. Youth-facing screens remain number-free and no child calorie targets, deficit, weight, or physique tracking are provided. Parent records are not included in exports or cloud backups; the local PIN is a convenience barrier, not real account isolation. Importing or clearing local storage can erase these records. Only use when helpful for care, not for restriction.

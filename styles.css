@@ -30,3 +30,13 @@ input:not([type=checkbox]):not([type=radio]),select,textarea{min-height:46px;bor
 @media(max-width:680px){.main{padding-top:calc(15px + env(safe-area-inset-top));padding-bottom:calc(92px + env(safe-area-inset-bottom))}.topline{margin-bottom:20px}.mobilebrand{font-size:22px;letter-spacing:-.7px}.hero{min-height:152px;padding:19px;gap:9px}.hero h2{font-size:23px}.stat{padding:13px 9px}.stat strong{font-size:21px}.card{padding:17px;border-radius:19px}.bottomnav{background:#ffffffee;backdrop-filter:blur(20px);box-shadow:0 -5px 20px #1547330a}.bottomnav .navbtn{min-height:52px;min-width:55px;font-size:10px;font-weight:650;padding:6px 8px;border-radius:14px}.bottomnav .navbtn.active{background:#f8df36;color:#103b2b;font-weight:800}.dialog{padding:18px;border-radius:22px}.dialog .actions{bottom:-18px}.dialog h2{font-size:22px}.meal-choice{gap:5px;padding:12px 8px}.meal-choice .btn.small{padding:8px;font-size:12px}.weekday-picker{gap:4px}.day-choice span{min-height:40px;font-size:11px}}
 @media(max-width:375px){.stat strong{font-size:18px}.day-choice span{font-size:10px}.bottomnav .navbtn{min-width:48px}.meal-choice strong{font-size:13px}.meal-choice .btn.small{padding:6px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+/* v1.3 food logging */
+.quick-actions{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0}
+.quick-row{border:1px solid var(--border);border-radius:15px;padding:12px;margin:10px 0;background:#f8faf7}
+.quick-row>small{display:block;color:var(--sub);margin-bottom:5px;overflow-wrap:anywhere}
+.quick-label{display:flex;flex-direction:column;gap:4px;min-width:0;font-size:12px;font-weight:700;color:var(--sub)}
+.quick-portion{display:grid;grid-template-columns:minmax(72px,1fr) minmax(80px,1fr) auto;gap:8px;align-items:end;margin-top:8px}
+.quick-note{display:block;margin-top:5px;color:var(--warn)}
+#quick-preview{margin-top:14px}
+@media(max-width:380px){.quick-portion{gap:5px}.quick-portion .btn{padding:8px 6px;font-size:12px}}
