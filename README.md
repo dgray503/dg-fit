@@ -1,4 +1,4 @@
-# DG Fit Family (version 1.4)
+# DG Fit Family (version 1.4.1)
 
 A responsive, installable, offline-capable progressive web app. No build process or package installation required.
 
@@ -54,3 +54,10 @@ Meal nutrients are illustrative estimates for adult portions (kcal computed from
 - Beef pho uses a 3-cup USDA survey estimate summarized at https://macroji.com/blog/pho-calories (566 kcal, 42.7 g protein, 41.2 g carbs, 24 g fat). Other prepared meals use illustrative recipe/portion estimates, not verified nutrition labels. Check labels and actual serving sizes, and use the linked free USDA FoodData Central search for unlisted items. Food allergy tags are not exhaustive; e.g., pho may contain fish sauce.
 - Recent Quick Log meals and favorites can be re-logged. Existing saved records and optional adult nutrition settings remain unchanged. Child-facing nutrition counts remain disabled.
 
+
+### Version 1.4.1 — Youth baseball and athletic skills
+- Youth profiles can select **Baseball performance** plus **Build strength**. All home training days mix developmentally appropriate general strength and athletic/baseball skills, including coordination, balance, first steps, footwork, soft-ball fielding and supervised tee work.
+- Choose team workload (in-season/year-round or off-season), recurring game/practice days, available gear, preferred days, time and target date. Team days are kept free of extra home workouts; in-season scheduling reserves recovery and limits home sessions to at most two nonconsecutive days per week, reducing frequency as team commitments increase. A temporary Skip home workout today control covers irregular commitments or fatigue without erasing logs.
+- Equipment-aware exercises use light resistance bands, soft practice balls or baseballs at an appropriate field, glove, bat and tee, optional cones/markers and jump rope, with bodyweight alternatives. No maximal lifting, weighted bats, pitching workload, or high-effort throwing program.
+- Youth skill practice starts with one round. From week 4, an optional second strength set is listed when time and recovery permit; easier weeks use one set. Original technique guides and links to MLB/USA Baseball demonstrations, AAP youth strength guidance and Pitch Smart are provided. Parent or qualified coach supervision and a safe practice space are required.
+- Existing profiles, nutrition preferences, records, and adult programs are retained. The AI nutrition integration is not included in this release.
