@@ -1,4 +1,4 @@
-# DG Fit Family (version 1.4.1)
+# DG Fit Family (version 1.4.2)
 
 A responsive, installable, offline-capable progressive web app. No build process or package installation required.
 
@@ -61,3 +61,10 @@ Meal nutrients are illustrative estimates for adult portions (kcal computed from
 - Equipment-aware exercises use light resistance bands, soft practice balls or baseballs at an appropriate field, glove, bat and tee, optional cones/markers and jump rope, with bodyweight alternatives. No maximal lifting, weighted bats, pitching workload, or high-effort throwing program.
 - Youth skill practice starts with one round. From week 4, an optional second strength set is listed when time and recovery permit; easier weeks use one set. Original technique guides and links to MLB/USA Baseball demonstrations, AAP youth strength guidance and Pitch Smart are provided. Parent or qualified coach supervision and a safe practice space are required.
 - Existing profiles, nutrition preferences, records, and adult programs are retained. The AI nutrition integration is not included in this release.
+
+
+### Version 1.4.2 — Strength-first youth athletic training
+- Youth baseball plans prioritize full-body strength: legs, back, chest, hips and core. Rotate one short athletic skill per session (footwork, soft-object hand-eye coordination, or comfortable stamina intervals). No tee hitting, glove fielding, or extra throwing in the scheduled home program.
+- Allocate about 10–15% of planned session time to athletic skills (2–4 minutes for 15–30 minute sessions); the remainder includes general strength, warm-up and cool-down. Actual duration may vary; never rush warm-up or rest to meet a percentage. Team workload and nonconsecutive recovery scheduling are unchanged.
+- From week 3, add a second controlled strength set where time and readiness allow; easier weeks reduce to one set. No maximal lifts or physique goals for youth.
+- Exercise guides open individual demonstration videos (or a single-video page), not a multi-exercise library or search results. Use the written DG Fit movement instructions and age-appropriate intensity; demonstration videos may show different progressions. External video playback requires internet and can change over time.
